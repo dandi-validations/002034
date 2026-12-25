@@ -1,0 +1,268 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-25T14:13:11+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-25T14:13:11+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 002034 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002034 --output ./derivatives bash './code/run.sh' '.' '002034' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002034/draft/dandiset.yaml?versionId=9MYeX1aisH._.hUuF9z0.ap_qdjEdOtH'"...
+2026-12-25T14:13:11+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002034 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d14-6mm-SC-123107.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d12-102mm-121607.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d14-1mm-120607.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d15-149mm-SC-123107.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d14-980mm-120308.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d14-870mm-120507.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d12-663mm-121007.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d15-393mm-122707.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d15-50mm-120507.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d14-040mm-120907.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d15-5mm-120108.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d15-662mm-120207.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d16-666mm-121707.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d19-462mm-120708.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d18-799mm-121008.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d17-948mm-120908.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d8-550mm-122706.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Ci-LC-d8-440mm-122706.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiCM101019d.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX101119c.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX101130c.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX101119b.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX110121b.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX110125a.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiCM101025b.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX110128a.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX110126a.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX110117a.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX110124a.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-012014-d16-106-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-012014-d16-500-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX101217b.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-012314-d14-999-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-012314-d15-090-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-022414-d17-868-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-022714-d18-469-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-022814-d13-173-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-022714-d18-402-FixnStim.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-030714-d13-533-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-032014-d15-300-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-012214-15-5-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-CiFIX120410a.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-032014-d15-700-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-022814-d13-467-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-032814-d14-631-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-041514-d15-750-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-033114-d15-431-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-041814-d14-904-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-041714-d15-1-FixnBeep.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-022613-d10-225-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-102813-d14-167-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-030513-d11-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-030513-d11.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-022713-d11-565-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Cicero/sub-Cicero_ses-Cicero-032814-d14-700-FixnBeep2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-022813-d9-8.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-030813-d-9-4.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-030613-d-14-299-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031313-d10-2-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031313-d10-8-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031513-d12-2-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-030713-d12-745-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-030113-d10-5-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031313-d11-1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031513-d12-763-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031413-d14-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031813-d12-792-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031913-d12-7-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-032913-d12-3-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-040113-d11-737-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-032013-d12-3-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-031813-d12-372-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-040313-d10-430-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-040213-d11-886-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-052913-d-18-4-Fixation2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-032113-d14-2-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-060613-d-16-330-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-061913-d10-058-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-061813-d11-715-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-060413-d12-3-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-060613-d-16-655-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-062413-d12-720-Fixn.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002034/sub-Oz/sub-Oz_ses-Oz-060713-d-11-7-Fixn.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 83)
+Registered 83 of 83 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002034 (--missing-file-content=stream, -J 8) ===
+2026-12-25 14:13:17,159 [    INFO] Validating 83 files
+2026-12-25 14:13:27,676 [    INFO] [1/83] sub-Oz/sub-Oz_ses-Oz-062413-d12-720-Fixn.nwb: 1 issue
+2026-12-25 14:13:27,797 [    INFO] [2/83] sub-Oz/sub-Oz_ses-Oz-030813-d-9-4.nwb: 1 issue
+2026-12-25 14:13:28,038 [    INFO] [3/83] sub-Oz/sub-Oz_ses-Oz-060613-d-16-655-Fixn.nwb: 1 issue
+2026-12-25 14:13:28,534 [    INFO] [4/83] sub-Oz/sub-Oz_ses-Oz-040213-d11-886-Fixn.nwb: 1 issue
+2026-12-25 14:13:28,579 [    INFO] [5/83] sub-Oz/sub-Oz_ses-Oz-022813-d9-8.nwb: 1 issue
+2026-12-25 14:13:28,660 [    INFO] [6/83] sub-Oz/sub-Oz_ses-Oz-040313-d10-430-Fixn.nwb: 1 issue
+2026-12-25 14:13:28,679 [    INFO] [7/83] sub-Oz/sub-Oz_ses-Oz-031513-d12-2-Fixn.nwb: 1 issue
+2026-12-25 14:13:28,705 [    INFO] [8/83] sub-Oz/sub-Oz_ses-Oz-031813-d12-372-Fixn.nwb: 1 issue
+2026-12-25 14:13:30,204 [    INFO] [9/83] sub-Oz/sub-Oz_ses-Oz-031313-d10-2-Fixn.nwb: 1 issue
+2026-12-25 14:13:30,705 [    INFO] [10/83] sub-Oz/sub-Oz_ses-Oz-030613-d-14-299-Fixn.nwb: OK
+2026-12-25 14:13:31,341 [    INFO] [11/83] sub-Oz/sub-Oz_ses-Oz-030513-d11-8.nwb: 1 issue
+2026-12-25 14:13:31,456 [    INFO] [12/83] sub-Oz/sub-Oz_ses-Oz-032013-d12-3-Fixn.nwb: 1 issue
+2026-12-25 14:13:31,588 [    INFO] [13/83] sub-Oz/sub-Oz_ses-Oz-030513-d11.nwb: 1 issue
+2026-12-25 14:13:31,728 [    INFO] [14/83] sub-Oz/sub-Oz_ses-Oz-060413-d12-3-Fixn.nwb: 1 issue
+2026-12-25 14:13:31,974 [    INFO] [15/83] sub-Oz/sub-Oz_ses-Oz-030713-d12-745-Fixn.nwb: 1 issue
+2026-12-25 14:13:31,980 [    INFO] [16/83] sub-Oz/sub-Oz_ses-Oz-031513-d12-763-Fixn.nwb: 1 issue
+2026-12-25 14:13:32,883 [    INFO] [17/83] sub-Oz/sub-Oz_ses-Oz-022713-d11-565-Fixn.nwb: 1 issue
+2026-12-25 14:13:33,425 [    INFO] [18/83] sub-Oz/sub-Oz_ses-Oz-022613-d10-225-Fixn.nwb: 1 issue
+2026-12-25 14:13:34,036 [    INFO] [19/83] sub-Oz/sub-Oz_ses-Oz-061813-d11-715-Fixn.nwb: 1 issue
+2026-12-25 14:13:34,100 [    INFO] [20/83] sub-Oz/sub-Oz_ses-Oz-031313-d11-1.nwb: 1 issue
+2026-12-25 14:13:34,512 [    INFO] [21/83] sub-Oz/sub-Oz_ses-Oz-040113-d11-737-Fixn.nwb: 1 issue
+2026-12-25 14:13:34,540 [    INFO] [22/83] sub-Oz/sub-Oz_ses-Oz-031813-d12-792-Fixn.nwb: 1 issue
+2026-12-25 14:13:34,545 [    INFO] [23/83] sub-Oz/sub-Oz_ses-Oz-061913-d10-058-Fixn.nwb: 1 issue
+2026-12-25 14:13:34,902 [    INFO] [24/83] sub-Oz/sub-Oz_ses-Oz-030113-d10-5-Fixn.nwb: 1 issue
+2026-12-25 14:13:35,759 [    INFO] [25/83] sub-Oz/sub-Oz_ses-Oz-032113-d14-2-Fixn.nwb: 1 issue
+2026-12-25 14:13:36,008 [    INFO] [26/83] sub-Oz/sub-Oz_ses-Oz-031913-d12-7-Fixn.nwb: 1 issue
+2026-12-25 14:13:36,674 [    INFO] [27/83] sub-Oz/sub-Oz_ses-Oz-031413-d14-Fixn.nwb: 1 issue
+2026-12-25 14:13:36,818 [    INFO] [28/83] sub-Oz/sub-Oz_ses-Oz-060613-d-16-330-Fixn.nwb: 1 issue
+2026-12-25 14:13:36,999 [    INFO] [29/83] sub-Oz/sub-Oz_ses-Oz-031313-d10-8-Fixn.nwb: OK
+2026-12-25 14:13:37,309 [    INFO] [30/83] sub-Oz/sub-Oz_ses-Oz-052913-d-18-4-Fixation2.nwb: 1 issue
+2026-12-25 14:13:37,399 [    INFO] [31/83] sub-Oz/sub-Oz_ses-Oz-032913-d12-3-Fixn.nwb: 1 issue
+2026-12-25 14:13:37,705 [    INFO] [32/83] sub-Oz/sub-Oz_ses-Oz-060713-d-11-7-Fixn.nwb: 1 issue
+2026-12-25 14:13:38,766 [    INFO] [33/83] sub-Cicero/sub-Cicero_ses-Cicero-022414-d17-868-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:38,890 [    INFO] [34/83] sub-Cicero/sub-Cicero_ses-CiFIX110117a.nwb: 1 issue
+2026-12-25 14:13:39,679 [    INFO] [35/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d15-149mm-SC-123107.nwb: 1 issue
+2026-12-25 14:13:39,967 [    INFO] [36/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d15-50mm-120507.nwb: 1 issue
+2026-12-25 14:13:40,133 [    INFO] [37/83] sub-Cicero/sub-Cicero_ses-CiFIX120410a.nwb: 1 issue
+2026-12-25 14:13:40,166 [    INFO] [38/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d19-462mm-120708.nwb: 1 issue
+2026-12-25 14:13:40,236 [    INFO] [39/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d12-102mm-121607.nwb: OK
+2026-12-25 14:13:40,869 [    INFO] [40/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d14-980mm-120308.nwb: 1 issue
+2026-12-25 14:13:41,782 [    INFO] [41/83] sub-Cicero/sub-Cicero_ses-Cicero-032814-d14-631-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:41,798 [    INFO] [42/83] sub-Cicero/sub-Cicero_ses-CiFIX110124a.nwb: 1 issue
+2026-12-25 14:13:42,528 [    INFO] [43/83] sub-Cicero/sub-Cicero_ses-Cicero-041714-d15-1-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:42,683 [    INFO] [44/83] sub-Cicero/sub-Cicero_ses-CiFIX110125a.nwb: 1 issue
+2026-12-25 14:13:42,954 [    INFO] [45/83] sub-Cicero/sub-Cicero_ses-Cicero-012014-d16-106-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:43,094 [    INFO] [46/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d17-948mm-120908.nwb: 1 issue
+2026-12-25 14:13:43,135 [    INFO] [47/83] sub-Cicero/sub-Cicero_ses-Cicero-022714-d18-402-FixnStim.nwb: OK
+2026-12-25 14:13:43,467 [    INFO] [48/83] sub-Cicero/sub-Cicero_ses-Cicero-041514-d15-750-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:44,456 [    INFO] [49/83] sub-Cicero/sub-Cicero_ses-CiFIX101119c.nwb: 1 issue
+2026-12-25 14:13:44,699 [    INFO] [50/83] sub-Cicero/sub-Cicero_ses-Cicero-022714-d18-469-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:45,006 [    INFO] [51/83] sub-Cicero/sub-Cicero_ses-Cicero-012014-d16-500-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:45,528 [    INFO] [52/83] sub-Cicero/sub-Cicero_ses-CiCM101019d.nwb: 1 issue
+2026-12-25 14:13:45,623 [    INFO] [53/83] sub-Cicero/sub-Cicero_ses-Cicero-033114-d15-431-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:46,114 [    INFO] [54/83] sub-Cicero/sub-Cicero_ses-Cicero-041814-d14-904-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:46,137 [    INFO] [55/83] sub-Cicero/sub-Cicero_ses-CiFIX101130c.nwb: OK
+2026-12-25 14:13:46,137 [    INFO] [56/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d12-663mm-121007.nwb: 1 issue
+2026-12-25 14:13:47,278 [    INFO] [57/83] sub-Cicero/sub-Cicero_ses-Cicero-032014-d15-700-FixnBeep.nwb: OK
+2026-12-25 14:13:47,446 [    INFO] [58/83] sub-Cicero/sub-Cicero_ses-CiFIX101119b.nwb: OK
+2026-12-25 14:13:48,003 [    INFO] [59/83] sub-Cicero/sub-Cicero_ses-Cicero-102813-d14-167-Fixn.nwb: 1 issue
+2026-12-25 14:13:48,253 [    INFO] [60/83] sub-Cicero/sub-Cicero_ses-CiCM101025b.nwb: OK
+2026-12-25 14:13:48,394 [    INFO] [61/83] sub-Cicero/sub-Cicero_ses-Cicero-032814-d14-700-FixnBeep2.nwb: OK
+2026-12-25 14:13:48,880 [    INFO] [62/83] sub-Cicero/sub-Cicero_ses-CiFIX110121b.nwb: OK
+2026-12-25 14:13:49,212 [    INFO] [63/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d14-870mm-120507.nwb: 1 issue
+2026-12-25 14:13:49,229 [    INFO] [64/83] sub-Cicero/sub-Cicero_ses-Cicero-022814-d13-467-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:49,965 [    INFO] [65/83] sub-Cicero/sub-Cicero_ses-CiFIX110128a.nwb: 1 issue
+2026-12-25 14:13:50,259 [    INFO] [66/83] sub-Cicero/sub-Cicero_ses-Cicero-032014-d15-300-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:50,885 [    INFO] [67/83] sub-Cicero/sub-Cicero_ses-Cicero-012214-15-5-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:51,194 [    INFO] [68/83] sub-Cicero/sub-Cicero_ses-CiFIX101217b.nwb: 1 issue
+2026-12-25 14:13:51,396 [    INFO] [69/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d14-6mm-SC-123107.nwb: 1 issue
+2026-12-25 14:13:51,802 [    INFO] [70/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d14-040mm-120907.nwb: 1 issue
+2026-12-25 14:13:52,018 [    INFO] [71/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d16-666mm-121707.nwb: 1 issue
+2026-12-25 14:13:52,112 [    INFO] [72/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d14-1mm-120607.nwb: 1 issue
+2026-12-25 14:13:52,942 [    INFO] [73/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d15-393mm-122707.nwb: 1 issue
+2026-12-25 14:13:53,200 [    INFO] [74/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d18-799mm-121008.nwb: 1 issue
+2026-12-25 14:13:53,889 [    INFO] [75/83] sub-Cicero/sub-Cicero_ses-Cicero-022814-d13-173-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:54,183 [    INFO] [76/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d15-5mm-120108.nwb: 1 issue
+2026-12-25 14:13:54,361 [    INFO] [77/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d8-550mm-122706.nwb: 1 issue
+2026-12-25 14:13:54,433 [    INFO] [78/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d8-440mm-122706.nwb: 1 issue
+2026-12-25 14:13:55,055 [    INFO] [79/83] sub-Cicero/sub-Cicero_ses-Cicero-012314-d14-999-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:55,088 [    INFO] [80/83] sub-Cicero/sub-Cicero_ses-Ci-LC-d15-662mm-120207.nwb: 1 issue
+2026-12-25 14:13:55,520 [    INFO] [81/83] sub-Cicero/sub-Cicero_ses-Cicero-012314-d15-090-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:56,123 [    INFO] [82/83] sub-Cicero/sub-Cicero_ses-Cicero-030714-d13-533-FixnBeep.nwb: 1 issue
+2026-12-25 14:13:56,469 [    INFO] [83/83] sub-Cicero/sub-Cicero_ses-CiFIX110126a.nwb: 1 issue
+2026-12-25 14:13:57,734 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 156
+By severity:
+  WARNING: 73
+  INFO: 83
+By validator:
+  dandi: 83
+  nwbinspector: 73
+By standard:
+  DANDI-LAYOUT: 83
+  N/A: 73
+2026-12-25 14:13:57,735 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.13.15Z-4032.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-25 14:13:58,369 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.13.58Z-23438.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002034/002034/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002034/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-25T14:13:59+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 002034 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002034 --output ./derivatives bash './code/run.sh' '.' '002034' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002034/draft/dandiset.yaml?versionId=9MYeX1aisH._.hUuF9z0.ap_qdjEdOtH'
+Log files location: ./logs/duct_
+Wall Clock Time: 48.231 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 1.6 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 237.3 GB
+Memory Peak Percentage: 12.80%
+Memory Average Percentage: 9.31%
+CPU Peak Usage: 452.30%
+Average CPU Usage: 230.76%
+
